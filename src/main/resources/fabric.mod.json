@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "quit_anvil",
+  "version": "${version}",
+  "name": "Quit Anvil",
+  "description": "quit anvil gui with your inventory hotkey",
+  "authors": ["CCPCT"],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["CCPCT.quit_anvil.Quit_anvil"],
+    "modmenu": ["CCPCT.quit_anvil.modConfig.ModMenuHandler"]
+  },
+  "mixins": [
+    "quit_anvil.mixins.json"
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "fabricloader": "*",
+    "minecraft": "${minecraft_range}",
+    "java": ">=25",
+    "modmenu": "*",
+    "cloth-config": "*"
+  }
+}
